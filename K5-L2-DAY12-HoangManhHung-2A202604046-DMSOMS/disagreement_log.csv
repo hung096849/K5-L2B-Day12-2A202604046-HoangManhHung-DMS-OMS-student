@@ -1,0 +1,6 @@
+\xef\xbb\xbfframe,doi_tuong,mo_ta,verdict,guideline_rule,action
+S07_rgb,child_seat,"Ảnh tối, ghế trẻ em khó thấy nhưng vẫn gán",ambiguous,4.8 / 4.4-4,"Chỉnh brightness/contrast; occupied = unknown nếu không thấy rõ bên trong"
+S05_ir,face,"Tóc che nửa khuôn mặt, không gán face",ambiguous,4.5,"Giữ không vẽ nếu không thấy cả mắt lẫn mũi; ghi lý do"
+S05_rgb,face,"Mặt tối, không gán face",ambiguous,4.5 / 4.4-4,"Chỉnh brightness trước khi kết luận; không đoán"
+S03_rgb,object,"Túi rear_left quá tối, chỉ thấy phần quai, vẫn gán",ambiguous,4.8 / 4.4-4,"type = other nếu không chắc là bag"
+# Ghi chú: đây là tự review, không phải diff với bạn (không có người được ghép).

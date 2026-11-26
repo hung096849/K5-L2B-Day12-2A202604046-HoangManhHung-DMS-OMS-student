@@ -1,0 +1,5 @@
+\xef\xbb\xbfframe,source,hien_tuong,truong_nhan_bi_anh_huong
+S07_rgb,IR_sim,"Ảnh RGB tối, không thấy rõ ghế trẻ em; quan sát kỹ vẫn nhận ra nên vẫn gán","child_seat (box, occupied)"
+S05_ir,IR_sim,"Tóc che nửa khuôn mặt nên không gán box face","face"
+S05_rgb,IR_sim,"Khuôn mặt người ngồi bị tối nên không gán box face","face"
+S03_rgb,IR_sim,"Túi xách ở rear_left quá tối trong khi ngoài trời sáng; vẫn gán vì thấy một phần quai túi","object (type)"
